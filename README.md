@@ -75,6 +75,6 @@ docs/                     Reports, user test, contributions, video outline
 - What changed: [`docs/CHANGELOG_WEEK11.md`](docs/CHANGELOG_WEEK11.md)
 - Checklist: [`docs/WEEK11_SUBMISSION_CHECKLIST.md`](docs/WEEK11_SUBMISSION_CHECKLIST.md) · Laptop setup: [`docs/SETUP_ON_YOUR_LAPTOP.md`](docs/SETUP_ON_YOUR_LAPTOP.md)
 - Contributions: [`docs/CONTRIBUTIONS.md`](docs/CONTRIBUTIONS.md)
-- Demo video (7 min): [Google Drive](https://drive.google.com/file/d/1QuvtjTGiOWjX4mo5katx3btp5831MB9x/view?usp=drive_link); outline in [`docs/VIDEO_SCRIPT_WEEK11.md`](docs/VIDEO_SCRIPT_WEEK11.md)
+- Demo video (7 min): [Google Drive](https://drive.google.com/file/d/18p8v0rZ64mZzTCIZRuSlklKww63XaQ97/view?usp=sharing); outline in [`docs/VIDEO_SCRIPT_WEEK11.md`](docs/VIDEO_SCRIPT_WEEK11.md)
 
 **Week 10 (preserved)**: [`docs/week10/`](docs/week10/) and git tag `week10-submission`.
